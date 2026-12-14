@@ -82,6 +82,8 @@ nav:
       - First Responder: guides/06-IAM-First-Responder-Labs.md
       - Workload Identity: guides/07-CICD-Workload-Identity-Labs.md
       - Graph PowerShell: guides/10-entra_iam_microsoft_graph_toolkit.md
+  - Platform Updates:
+      - December 2026 briefing: platform-updates/2026-12-iam-release-briefing.md
   - Architecture:
       - Identity Flows: architecture/identity-flows.md
       - Enterprise Patterns: architecture/platform-patterns.md
