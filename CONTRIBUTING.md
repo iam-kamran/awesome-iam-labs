@@ -1,49 +1,20 @@
-# Contributing
+# Project scope and reuse
 
-Thank you for helping improve **Awesome IAM Labs**.
+**Awesome IAM Labs** is a personal IAM learning and portfolio project maintained by its owner.
 
-The goal is to keep this repository practical, technically sound, and useful to learners and IAM practitioners.
+The repository is published for public viewing and learning. External contributions, pull requests, and issue-based content submissions are not being accepted.
 
-## Good contributions
+No open-source licence or general permission to reuse, modify, redistribute, or commercially exploit the repository's original content is granted. Unless a specific item states otherwise, all rights are reserved by the copyright holder. Public visibility on GitHub does not itself grant a reuse licence.
 
-- Hands-on labs with reproducible steps
-- Identity architecture diagrams and flow explanations
-- Entra, Okta, SailPoint and workload identity examples
-- IAM operations and incident investigation scenarios
-- Corrections, clarifications and updated vendor references
-- Interview questions based on realistic engineering situations
+If you spot an issue, you may use the public material as a reference for your own learning, but please do not submit changes to this repository.
 
-## Before opening a pull request
+## Safe use
 
-1. Search existing guides to avoid duplicating material.
-2. For a substantial change, open an issue first to discuss the proposed scope.
-3. Use Markdown headings and descriptive file names.
-4. Distinguish verified behaviour from assumptions or personal observations.
-5. Link official vendor documentation for product-specific claims where appropriate.
+- Treat examples as educational, not production-ready implementation instructions.
+- Verify current vendor documentation, licensing, and platform behaviour.
+- Use isolated test environments.
+- Never reuse credentials, tokens, private keys, customer data, or tenant-specific identifiers from examples.
 
-## Lab submission checklist
+## Contact
 
-A useful lab should include:
-
-- **Objective:** What should the learner understand or accomplish?
-- **Prerequisites:** Tenant, license, role, tools and setup required.
-- **Scenario:** The real-world identity or access problem.
-- **Steps:** Clear, ordered instructions.
-- **Expected result:** What should happen?
-- **Validation:** How to prove that it worked (or failed as expected).
-- **Troubleshooting:** Common failure points and diagnostic evidence.
-- **Cleanup:** How to remove test objects and avoid unexpected costs.
-
-## Security and privacy
-
-- Never commit passwords, access tokens, client secrets, private keys or credentials.
-- Use fictional names and sanitized identifiers in examples.
-- Remove personal, customer and tenant-sensitive data from screenshots and logs.
-- Do not include destructive instructions without clear warnings and safe test guidance.
-- Test scripts in a non-production environment before submitting them.
-
-## Writing style
-
-Prefer concise explanations, meaningful headings, tables for comparisons, and code blocks for commands. Explain acronyms on first use. Keep the learner's objective visible throughout the lab.
-
-Thank you for sharing your knowledge with the IAM community.
+For professional context, see the owner's [LinkedIn profile](https://www.linkedin.com/in/karifa/).
