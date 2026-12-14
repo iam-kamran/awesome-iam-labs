@@ -97,9 +97,9 @@ A productive lab loop:
 !!! warning "Use a safe environment"
     Some exercises require licensed services, cloud resources or vendor-specific tooling. Check prerequisites and potential costs before starting. Do not run destructive experiments against production identities or access.
 
-## Contribute to the IAM community
+## Project scope
 
-Found an issue, learned something useful, or want to contribute a lab? Start with the [contribution guide](contributing.md). Keep examples sanitized and never commit credentials, tokens, private keys or customer data.
+Awesome IAM Labs is a personal learning and portfolio project. The materials are published for public viewing; external contributions are not accepted and no open-source reuse licence is granted. See the [project scope and reuse notice](contributing.md).
 
 ---
 
