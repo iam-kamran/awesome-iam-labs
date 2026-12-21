@@ -85,6 +85,8 @@ nav:
   - Architecture:
       - Identity Flows: architecture/identity-flows.md
       - Enterprise Patterns: architecture/platform-patterns.md
+  - Platform Updates:
+      - December 21 update: platform-updates/2026-12-21-weekly-delta.md
   - Operations & Engineering:
       - Entra Portal vs Graph: guides/09-Entra-Portal-Limitations-vs-PowerShell-Graph.md
   - Career:
